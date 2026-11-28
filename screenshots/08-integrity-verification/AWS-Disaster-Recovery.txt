@@ -1,0 +1,5 @@
+AWS Cross Region Replication Test
+Source: Mumbai (ap-south-1)
+Destination: Singapore (ap-southeast-1)
+
+New test of CRR 3
